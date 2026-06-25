@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài nộp hoàn chỉnh Day 21 — Thiết kế Test Inputs cho AI Evals">
+  <title>Day 21 · Bài nộp hoàn chỉnh</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="topbar">
+    <button class="icon-button mobile-only" id="menuButton" aria-label="Mở mục lục" aria-expanded="false">☰</button>
+    <a class="brand" href="#top" aria-label="Về đầu trang">
+      <span class="brand-mark">21</span>
+      <span>
+        <strong>AI Evals Submission</strong>
+        <small>Complete edition</small>
+      </span>
+    </a>
+    <div class="top-actions">
+      <a class="button ghost" href="./day21-lab-instruction.pdf" target="_blank" rel="noreferrer">PDF gốc</a>
+      <a class="button ghost" href="./day21.md" download>Tải bài .md</a>
+      <a class="button ghost" href="./day21-scenario-dataset-v0.csv" download>Tải v0 CSV</a>
+      <a class="button ghost" href="./day21-scenario-dataset-v1.csv" download>Tải CSV</a>
+      <button class="icon-button" id="printButton" aria-label="In tài liệu">⎙</button>
+      <button class="icon-button" id="themeButton" aria-label="Đổi giao diện sáng tối">◐</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="search-wrap">
+        <label for="searchInput">Tìm trong tài liệu</label>
+        <div class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Ví dụ: coverage, dataset…" autocomplete="off">
+          <kbd>Ctrl K</kbd>
+        </div>
+        <p class="search-status" id="searchStatus" aria-live="polite"></p>
+      </div>
+      <nav id="toc" aria-label="Mục lục"></nav>
+      <div class="sidebar-note">
+        <span>14 trang PDF</span>
+        <span>25 mục chính</span>
+      </div>
+    </aside>
+
+    <div class="backdrop" id="backdrop"></div>
+
+    <main class="main" id="top">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">BÀI NỘP HOÀN CHỈNH · DAY 21</p>
+          <h1>Scenario Dataset<br>cho AI Evals</h1>
+          <p class="hero-copy">Bài làm hoàn chỉnh của Nguyễn Phúc cho AI Customer Support: 40 inputs v0, group coverage review và Dataset v1 gồm 36 scenarios.</p>
+        </div>
+        <div class="hero-card">
+          <span class="hero-number">36</span>
+          <span>scenarios cuối cùng</span>
+          <hr>
+          <strong>100% checklist</strong>
+          <small>Đủ phần cá nhân và nhóm</small>
+        </div>
+      </section>
+
+      <article id="content" class="document" aria-busy="true">
+        <div class="loading">
+          <span></span>
+          <p>Đang dựng tài liệu…</p>
+        </div>
+      </article>
+
+      <footer>
+        <span>Day 21 Lab · AI Evals</span>
+        <a href="#top">Lên đầu trang ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

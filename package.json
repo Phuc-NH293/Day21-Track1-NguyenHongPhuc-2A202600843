@@ -1,0 +1,9 @@
+{
+  "name": "day21-ai-evals-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Markdown conversion and web reader for the Day 21 AI Evals lab.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
